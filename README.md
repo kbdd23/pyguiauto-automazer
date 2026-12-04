@@ -1,11 +1,10 @@
-# Automaz(h)er v1.0
+# Automazer v1.0
 
 Automatiza la publicación de comentarios en sorteos de redes sociales mediante visión por computadora.
 
 Configura múltiples dominios(sorteos), define comentarios y etiquetados. Deja que el bot trabaje por ti comentando automáticamente.
 
 ## ¿Qué hace?
-**Versión 1.0**
 
 -**1. Reconocimiento visual** Busca en la pantalla la barra de navegación (URL), barra de comentarios, y botón de enviado.
 
@@ -162,11 +161,6 @@ Si el bot no inicia, puedes ver los logs de que falló al presionar `q` o apagar
 Las contribuciones son bienvenidas. Abre un issue o envia un pull request en GitHub.
 
 ---
-## Agradecimientos
-
-Agradezco a Annix por su idea inicial y la recomendación de utilizar pyguiauto
-
----
 
 ## Licencia
 
@@ -174,4 +168,4 @@ MIT License
 
 ---
 
-**Desarrollado por kbdd23**
+**Desarrollado por Francisco Vera - kbdd23**
